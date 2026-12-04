@@ -428,3 +428,10 @@ h1>span+span>i{animation-delay:.07s}
 /* keep the title readable when art runs behind it */
 .title h1,.title .tag{text-shadow:0 0 calc(10 * var(--u)) rgba(255,255,255,.85),0 0 calc(3 * var(--u)) rgba(255,255,255,.9)}
 .acts .list:not([aria-pressed=true]):not(:hover){background:#fff}
+
+/* bottom bar switched off in content.js (bottomBar: false); nothing else about it changes */
+.nobar .strip{display:none!important}
+.nobar .credit{bottom:calc(10 * var(--u))}
+.nobar [data-view=games] .credit{bottom:calc(99 * var(--p) + 10 * var(--u))}
+/* Events: keep the whiteboard clear of the wider EVENTS title */
+[data-view=events] .wb{width:min(540 * var(--u),100vw - 440 * var(--u))}

@@ -1,6 +1,7 @@
 (() => {
 'use strict';
 const C = window.XOXO, S = C.slides, GAMES = S.filter((s) => !s.board);
+if (C.bottomBar === false) document.documentElement.classList.add('nobar');
 const $ = (q, r = document) => r.querySelector(q), $$ = (q, r = document) => [...r.querySelectorAll(q)];
 const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const pad = (n) => String(n).padStart(2, '0');
