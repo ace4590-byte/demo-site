@@ -2,7 +2,7 @@
 window.XOXO = {
   invite: '',      // Discord invite link
   serverId: '',    // Discord server ID (turn on Server Settings, Widget) for the live member list
-  bottomBar: false, // the dark bar along the bottom of every page. Change to true to bring it back exactly as it was.
+  bottomBar: true,  // the dark bar along the bottom of every page. Change to false to hide it.
   members: 10,     // Community Members. Read live from the invite link once it is set; until then this number shows.
   together: '2026-12-04T00:00:00-05:00', // Hours Played Together counts up from this moment (Eastern). Set it to the day XOXO started.
   // Each game: players = how many of us play it (null shows a dash), launch = release date (days count rolls over at midnight Eastern),
